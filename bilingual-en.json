@@ -1,7 +1,206 @@
 {
   "version": 1,
-  "generated_at": "2026-11-23T01:27:20.431Z",
+  "generated_at": "2026-12-07T01:25:33.341Z",
   "translations": [
+    {
+      "article_id": "article-7268907e73ea0b3492890da1",
+      "source_sha256": "c9da610db1e480bf5f5e30910ecda861a3194980b77bd3fe4760d34e27281940",
+      "paragraphs": [
+        "Ukrainian outlet NV reported on December 6 that the state nuclear operator Energoatom said **the Zaporizhzhya Nuclear Power Plant had reconnected the Ferosplavna-1 line on the evening of December 5 and was switching its own electricity needs to Ukraine's grid**. This restoration report comes from the Ukrainian operator and goes beyond the IAEA's earlier announcement that repairs had begun that day.",
+        "In Update 378 on December 5, the International Atomic Energy Agency confirmed that the ninth localized ceasefire it had brokered had taken effect. Crews were repairing the 330-kilovolt external line on the north bank of the Dnipro, with agency personnel observing. The plant had lost its last external supply line on November 25, its 28th complete loss of off-site power during the war, and had relied on rotating emergency diesel generators to maintain safety functions.",
+        "The agency reported at that time that reactor heat removal and spent fuel pool cooling pumps were being operated intermittently to conserve fuel, with coolant temperatures kept within established safety parameters. Temperatures on site had fallen to minus 7 degrees Celsius. Restoring one power connection helps alleviate that condition but does not mean all supply redundancy has been restored. This ceasefire serves repairs to the plant's power line and is limited to the relevant work area; **it is not a ceasefire agreement across the entire Russia-Ukraine front**."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-a08474b6fd83bf8580a462b5",
+      "source_sha256": "87ff41819b433f97b3151768a386997bfe2176c11613817bbabde10bfa050639",
+      "paragraphs": [
+        "Stage 3 of the CS2 PGL Major Singapore concluded on December 6. **The eight playoff teams are FURIA, FUT, Vitality, G2, 1win (The One), NIP, NAVI, and Spirit**. FURIA and FUT advanced at 3-0, while Vitality, G2, and 1win finished 3-1. The remaining three teams secured their places in the final deciding series from the 2-2 pool.",
+        "The final three completed series were NIP 2-1 Legacy, NAVI 2-0 Aurora, and Spirit 2-1 MOUZ. NIP won the deciding Mirage map 22-18 after triple overtime, becoming the only team to progress through all stages from Stage 1 to the playoffs. Legacy, Aurora, and MOUZ were eliminated with 2-3 records.",
+        "All quarterfinal times here are Beijing time: **December 10 at 17:00, G2 versus NIP; at 20:00, FUT versus NAVI; December 11 at 17:00, Vitality versus 1win; at 20:00, FURIA versus Spirit**. Singapore and Beijing are both UTC+8. These are upcoming fixtures rather than completed results. FURIA, Spirit, and Vitality share one side of the bracket.",
+        "The playoffs take place at Singapore Indoor Stadium from December 10 to 13 in a single-elimination format. Quarterfinals and semifinals are best of three, while the grand final is best of five, with a third-place match also scheduled. Semifinals are on December 12 and the third-place match and final on December 13; precise start times for later rounds remain subject to organizer updates."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-cdb971e886ab8bc0912dbb9c",
+      "source_sha256": "585bbb120b1cf75c890f8f977a0d282a93bb22852577d6c185fb94eb5ee17844",
+      "paragraphs": [
+        "China's National Space Administration announced on December 5 that **Tianwen-2 had made its first sampling attempt at asteroid 2016 HO3 that day, collected material, and successfully lifted away**. At 07:30, from a height of 30 meters, the spacecraft autonomously matched the asteroid's rotation and attitude and aligned with the sampling site. It then descended vertically, made precise surface contact, and collected material using its excitation sampling device. Video from the sampling-monitor camera showed a successful collection.",
+        "The spacecraft rendezvoused with the asteroid on July 1, 2026, and subsequently acquired high-resolution imagery, spectra, and thermal radiation data at different heights. The mission team used these observations to analyze the target's orbit, rotation, shape, and surface properties, while continually optimizing sampling strategies and running ground simulations. The asteroid's complex rotation and small size pose major challenges for close approach and contact control.",
+        "The plan is to continue sampling and scientific observations while ensuring spacecraft safety, then begin the journey back to Earth in April 2027. The achievement so far is collecting material in space; **sample return and laboratory analysis on Earth have not yet been completed**. April refers to the planned departure for the return journey, while laboratory findings about sample composition await subsequent mission stages."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-ac4c28c6ab04bee8b170b8fa",
+      "source_sha256": "752593bc4b5e4e201b7caca53701c9c4d1c04fe7a3f5c0f10a86112a9f098f51",
+      "paragraphs": [
+        "In a joint statement on December 5, OpenAI and Anthropic said their researchers had independently found mathematical weaknesses in some cryptographic systems protecting internet communications while testing unreleased models, and had reported them to the U.S. government. **The statement does not disclose specific methods or exact discovery timelines, nor does it say that all currently used encryption has been broken**. The companies said the findings do not pose an immediate threat to the public.",
+        "They emphasized that the weaknesses do not affect the U.S. National Institute of Standards and Technology's post-quantum cryptography standards and are unrelated to Anthropic's recent lattice cryptography papers. They plan to advance migration of their own systems from several years out to the first half of 2027, with critical systems finishing earlier. They are also strengthening safeguards on commercial and internal models to restrict assistance in developing new attacks on widely used cryptographic systems.",
+        "The U.S. National Security Agency's December 2 announcement had already urged owners, operators, and vendors of national security systems to accelerate migration, with particular attention to inventories of cryptographic dependencies, firmware signatures, and hardware roots of trust. Some of these mechanisms are difficult to update after equipment is acquired. The companies' 2027 target is their own migration plan, rather than an accomplished industry-wide transition."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-4ab6c0f120d48e4006794b7c",
+      "source_sha256": "4f8ef109da570415936bcd1e7cc263258a00d0c704e4baf6442e8a8bc3fa6661",
+      "paragraphs": [
+        "The U.S. Bureau of Labor Statistics released its November employment report on December 4, with an **initial estimate of a 6,000 decline in nonfarm payrolls and an unemployment rate of 4.0%**. The agency described overall employment as essentially unchanged. Nonfarm payrolls had increased by an average of 67,000 a month over the preceding 12 months. About 6.9 million people were unemployed, down from 7.8 million a year earlier. Labor force participation was 61.8%, and the employment-population ratio was 59.3%.",
+        "Industry gains and losses offset one another. Health care added 17,000 jobs, below its preceding 12-month average of 30,000 a month. Manufacturing added 13,000, while transportation and warehousing lost 13,000, retail lost 6,000, and financial activities lost 5,000. Average hourly earnings on private nonfarm payrolls rose 8 cents to $38.10, up 0.2% on the month and 3.0% over the year. The average workweek remained at 34.4 hours.",
+        "The report also revised September's payroll increase down from 60,000 to 3,000 and October's from 165,000 to 144,000, reducing the combined total by 78,000. Payroll employment comes from the establishment survey, while unemployment comes from the household survey; they are not a single sample's balance sheet. November is an initial estimate and remains subject to revisions from additional reporting and seasonal adjustment."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-479aad624a0c93775df34496",
+      "source_sha256": "a03db342f89e8e1bc10f02e7f03a8e69c41b6d9d6357ce031efa8ea468f66973",
+      "paragraphs": [
+        "The Qwen team released Qwen4-35B-A3B on December 4, with model weights and configuration files publicly available on Hugging Face under the **Apache 2.0 license**. It is a mixture-of-experts model with a vision encoder, accepting text, images, and video and supporting a native context of 1,048,576 tokens. The release provides deployable model files rather than only a product announcement.",
+        "The model card lists a 35-billion-parameter language backbone with about 3 billion active parameters, plus approximately 20 billion n-gram embedding parameters and 2 billion multi-token prediction parameters. The 35B in its name therefore does not mean the entire set of files contains only 35 billion parameters. Its 40 layers combine Gated DeltaNet linear attention with sparse attention. Each expert layer has 256 routed experts, selects eight at a time, and also includes one shared expert.",
+        "Hugging Face collaborated with Qwen on deployment support for Transformers, llama.cpp, vLLM, SGLang, MLX, and other frameworks. The model card also links to Qwen Cloud for hosted service, whose regional availability, tools, and account conditions are distinct from local weight deployment. The publisher's coding, reasoning, and multimodal results reflect its evaluation setup; these charts alone do not establish superiority over larger models on every real-world task."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-80cba603e0326f264f20dda2",
+      "source_sha256": "1daf58be3fe065ff85fc04d50ad796920196d6eaec1f9b6f8616dab80d80eae8",
+      "paragraphs": [
+        "MiniMax published its M4 technical overview on December 4, describing a natively multimodal model with **2.74 trillion total parameters, 66 billion active parameters per token, and a one-million-token context window**. Its website provides API and MiniMax Code access links. The company also states that weights will be opened only after internal and third-party safety evaluations, which it hopes to complete within the next few weeks; the overview therefore does not mean the weights are already available for download.",
+        "All 68 attention layers use MSA2 sparse attention alongside MFlashKV, which moves most of the KV cache to SSD and retains hot data blocks and indices in high-bandwidth memory. MiniMax reports per-token KV cache requirements falling to one-quarter of the previous version, with prefill and decoding throughput gains reported as 4.48× and 8×. These are company results under particular system and comparison conditions, rather than speeds guaranteed on any hardware.",
+        "The company says reinforcement learning consumed compute equivalent to 20% of pretraining, with specialist models trained in 28 domains and then merged into a unified model. Raising reinforcement learning's compute share to 50% remains a future plan. The announcement also acknowledges a substantial gap from the strongest overseas models. Its cross-model throughput comparison between domestic chips and GB300 combines architectural and hardware differences and cannot alone establish a general-purpose chip performance ranking."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-e0ff803edbf7a3aed9d487d2",
+      "source_sha256": "8a9d1379c06031fe7abddcab665b8bf04592e37263797b558e95c9a37526920f",
+      "paragraphs": [
+        "Vivo announced on December 4 that **the S70 series will be unveiled on December 14 at 19:00 Beijing time**. Its poster confirms Tian Xiwei as the aesthetic ambassador and shows a professional flash portrait kit that must be purchased separately. The series includes S70 and S70 Flagship Edition. E-commerce channels are currently accepting reservations, rather than establishing post-launch general sales or disclosure of every configuration.",
+        "Product manager Han Boxiao said on November 26 that the Flagship Edition uses a zoom flash with brightness adjusted to focal length, X-series flash portrait algorithms, and a 64-megapixel periscope camera with Sony's LYTIA 610 sensor. The claim of more than three times the previous generation's flash brightness is a manufacturer comparison; the cited reporting provides no independent illumination or image-quality test.",
+        "The Flash Freeze Live feature described on November 30 combines flash portrait photography, spatial perception, and 3D reconstruction to generate an orbiting camera effect around the subject. It does not mean a physical camera moves around the person during capture. Rumored processor and display details have not become official specifications merely through the launch-date poster. Phone pricing, kit pricing, and supply arrangements await the event."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-6eaa0f7d52abe888217ddca5",
+      "source_sha256": "9f4302a7163f55137f824e0b3ebeae67900d39a4c4f9a7252b1887b2f8b5d989",
+      "paragraphs": [
+        "Netflix announced on December 4 that **STAGE 4 through STAGE 6 of STEEL BALL RUN JoJo's Bizarre Adventure comprise 12 episodes, beginning exclusively on the service on June 25, 2027, with new episodes every Friday**. A STAGE 4 teaser was also released. STAGE refers to this production's race-stage-based content divisions, not seasons four through six of the JoJo anime, and does not mean all 12 episodes will arrive on the first day.",
+        "Based on Hirohiko Araki's manga, the story is set in the United States in 1890 and centers on a 4,000-mile horse race across North America with a $50 million prize. Johnny Joestar and Gyro Zeppeli enter for their own reasons and travel together, with the new stages continuing their journey toward Kansas City. The official announcement currently lists STAGE 1 through STAGE 3 as available on Netflix.",
+        "The production credits list david production for animation, Yasuhiro Kimura and Hideya Takahashi as directors, Yasuko Kobayashi for series composition, and Yugo Kanno for music. The substantive update is the staggered release schedule for the next 12 episodes and the teaser. The announcement gives no critic or audience scores for the new stages, and reception of the already released material cannot simply be transferred to these 2027 episodes."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-66bab910eafe7b9a14c61e35",
+      "source_sha256": "759f58cfb0b7e2cd34a099361da38e59a92ccc1de6ab171a19d672c3b8d53313",
+      "paragraphs": [
+        "Croteam and Devolver Digital announced on December 3 that **The Talos Principle 3 is scheduled for March 11, 2027, on PC, PS5, and Xbox Series X|S**, accompanied by a release date trailer. Xbox is a newly confirmed platform in this announcement; the initial reveal in May mentioned only PC and PS5. The game remains in its pre-release phase, and neither a trailer nor a store page means it has already launched.",
+        "The creators position the third installment as the finale of the philosophical puzzle trilogy, set in a distant future where humanity has vanished and thinking machines have inherited the world. Players enter the Anomaly and explore environments through fragments of other worlds' memories, including a desert planet and the gardens of Elysium. First-person puzzle solving remains central, rather than a shift to action shooting.",
+        "The publisher promises new puzzle devices in each segment alongside returning mechanics, optional difficult puzzles, and hidden content. Steam's listed PC requirements include Windows 11 24H2, 80GB of storage, and at least 8GB of RAM. An SSD is recommended for the minimum configuration and required for the recommended configuration, which also specifies 16GB of RAM. These announced requirements do not replace independent measurements of final-version frame rates or performance across graphics cards."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-7f006054e4be776940290604",
+      "source_sha256": "00be7595e1200ea550e83f28a464d3f34d4a5b021268ce29375f4981b5dbc7fb",
+      "paragraphs": [
+        "Google introduced Gemini 4 Live and Gemini 4 Live Translate on December 2 for real-time voice agents and speech translation, respectively. Both began rolling out in Google AI Studio and the Gemini Live API. Live is already in the Gemini app and Antigravity and is expanding to Search, while Translate is rolling out in Google Translate and Meet. Business access and intelligent eyewear scheduled for December 10 remain subsequent integrations.",
+        "Google says Live's **time to first audio is down to 0.39 seconds, more than three times faster than Gemini 3.8 Live**, with developer-adjustable thinking levels. At high thinking, the company reports 79.6% on Tau Voice v2 versus 65.1% for the previous generation. This measures a voice agent's task completion under that test setup, rather than guaranteeing uniform responsiveness across every language, network, and tool call.",
+        "The translation model covers more than 70 languages. Google says the initial wait has fallen from over three seconds to under two, alongside improved echo handling. Developers also gain more than 2,000 preset voices, custom voice replication, proactive video, and other capabilities. The announcement spans both available and gradually rolling-out entry points, so it does not establish that every country, account, or device received every feature on the same day."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-dec420c8e6e6a522972f1370",
+      "source_sha256": "df61976c174a56767f0fe4ca79483cf45e724e713f16056c717ac801f034f59b",
+      "paragraphs": [
+        "French public-sector employees staged a one-day strike on December 1 to demand higher pay, supported by high school and university students. Reuters reported that **the day's demonstrations were largely peaceful, with Interior Ministry estimates of about 48,000 participants nationwide, including 6,000 in Paris**. The corresponding official figures for the previous unified protest day on November 17 were 146,000 nationwide and 28,000 in Paris.",
+        "The mobilization began in September with students seeking school building renovations, more teachers, and university reforms. It subsequently broadened into cost-of-living and wage protests, drawing in trade unions and political activists. December 1 was the fourth unified public-sector work stoppage since the student protests began.",
+        "The turnout comparison concerns two unified public-sector action days and cannot simply be combined with weekend rallies organized by different groups on other dates into a single statistical series. Some earlier protests involved violence, but the December 1 report describes largely peaceful demonstrations. Lower turnout alone also does not establish that wage demands have been resolved."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-c9607ba5c9e23b2c54d13562",
+      "source_sha256": "ef86876d126e6ed5d93bc629783db76bf5c536568ce61e9d32d6dd012b911497",
+      "paragraphs": [
+        "Huawei's December 1 announcement confirms a Widen the Wow global innovative product launch in Istanbul, Türkiye, on December 10, featuring eight products. **Pura X Max was already launched in China in April; this event focuses on its international debut**, rather than a first-ever unveiling in December or an already completed rollout of overseas stock.",
+        "The announced lineup comprises Pura X Max, Watch Air, Watch Ultimate 2 White Edition, FreeBuds 7, FreeClip 2 Color Play, FreeClip 2S, MatePad Air Z, and WiFi Mesh X2 Pro. Watch Air is specified at 6.9mm thick and 27g. FreeBuds 7 is positioned as open-fit noise-canceling earbuds, while the mesh router has a book-shaped design.",
+        "Watch Ultimate 2's Ski Mountaineering feature is planned through an OTA update, with availability dependent on the actual version. The announcement does not provide overseas prices, sale dates, and configurations for every region for all eight products. The event date marks further disclosure, rather than universal availability. Huawei also expressly describes the watches' health monitoring as reference information and states that the product is not a medical device."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-81866ae5f18ba9a69ca70fa5",
+      "source_sha256": "ebe5a611c50ab02f0d29c0c741829ce0bc29a069f533fae957182044b0cce90b",
+      "paragraphs": [
+        "Google's December Android Drop, announced on December 1, expands tap to share beyond Pixel. Users can open a photo in Google Photos and tap two compatible phones together to send photos, videos, or contact information. Listed devices include Xiaomi's 17 and 18 Pro series, the OPPO Find X10 series, and Motorola signature 27. **Samsung support is still described as coming soon, and the announcement does not list support for vivo X200**.",
+        "Google Photos video maker is now available globally, allowing users to select clips, templates, and music for automatic editing synchronized to the beat. Family Hub is also beginning a global phased rollout, consolidating family group locations, shared subscriptions, Google One storage, and related entry points in Android Settings. The conversational Ask Family Link assistant, by contrast, begins in U.S. English, with a different regional scope.",
+        "Gboard's American Sign Language-to-text capability requires selected Motorola, Samsung, and Pixel phones with Gemini Intelligence and Android 17; it is not a universal translator for every sign language. New 3D emoji are also limited to selected Android 17 devices. Email summaries and calendar actions in Android Auto require Android 11 or later and countries where both Android Auto and Gemini are supported."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-c0b3af56e8ef3565dbffd24a",
+      "source_sha256": "78904ba64aca7e3c49095db36b27df33f5c9668a04c8007e2d1642bffb85bd5f",
+      "paragraphs": [
+        "The National Bureau of Statistics reported on November 30 that **China's manufacturing purchasing managers' index (PMI) was 49.4% in November, up 0.1 percentage point from October but still below the 50% expansion threshold**. The composite PMI output index rose 0.3 percentage point to 50.0%, while the non-manufacturing business activity index was unchanged from October at 49.7%.",
+        "Within manufacturing, the production index rose from 49.8% to 50.5%, while new orders remained at 49.4%, indicating a stronger recovery in production than in demand. The PMI for large enterprises fell to 49.6%, while those for medium-sized and small enterprises rose to 49.8% and 47.8%, respectively. All three size groups remained below the threshold. The employment index was 48.3%, and raw material inventories stood at 47.8%.",
+        "In non-manufacturing, the construction activity index recovered 1.5 percentage points to 49.5%, while services fell 0.3 percentage point to 49.7%. The non-manufacturing new orders index rose to 45.7% but remained in contractionary territory. PMI is a seasonally adjusted diffusion index based on a monthly survey of purchasing managers. A reading of 49.4 does not mean industrial output fell 0.6% year on year, and a composite reading of 50 does not mean every industry expanded simultaneously."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-10c49621256034fe046cf1c7",
+      "source_sha256": "69feed6143e0b726bb1a141c380a19ea069a84525cdb33ce0539c85ba1885c92",
+      "paragraphs": [
+        "ByteDance's Seed team released Seed Audio 1.5 on November 30, **extending the maximum audio generation length from two minutes to six** and adding video references, multi-track separation, and finer timestamp control. The team says the product is available on Dreamina and other platforms. This is a product capability update; the announcement does not also provide downloadable model weights and an open license for them.",
+        "The model can combine text, audio, and video references, accept up to six audio clips in one request, and dub videos in more than 30 languages. Mouth movements, object contacts, and scene changes in video help constrain when sounds occur. Text supplies narration or off-screen information, while reference audio guides character voices. The team aims to reduce reliance on lengthy prompts to describe audiovisual relationships.",
+        "For post-production, tracks can be extracted by character, sound category, or requested combinations, rather than only fixed vocals or accompaniment. Music, effects, ambience, and dialogue all support timestamp controls. Demonstrations and evaluations on the website come from the development team. Leakage between separated tracks, long-sequence consistency, and dubbing alignment still depend on the material and task; the examples do not establish ready-to-deliver results for every production setting."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-14944b547dce006b7cbae60e",
+      "source_sha256": "94ad946a7a3cb5fe339a1cb95c730dddbb52f677d02ed9b5a2be42792284b240",
+      "paragraphs": [
+        "In a one-month post-launch statement on November 30, S-GAME founder and creative director Soulframe Liang confirmed that **new gameplay content for Phantom Blade Zero is already in development**. The team will continue improving and polishing the base game and expanding the series' stories. The statement gives no name, release date, or free-versus-paid arrangement for the new content, and does not confirm a large story expansion or boss challenge mode.",
+        "Liang said first-month sales exceeded the team's expectations but did not disclose a new cumulative sales total in this statement. His figures for the one-month milestone included more than 250,000 Steam reviews across languages, with positive reviews rising from 79% at launch to 95%, a Steam concurrent player peak of 830,000, and daily peaks still above 100,000 a month after release. These are developer disclosures at that time, rather than ratings or player counts newly measured in real time on December 7.",
+        "He also said nearly half of players across platforms had completed the game, while acknowledging that staffing, experience, and budget constraints prevented some ideas from being fully realized. Confirmation of future content goes beyond routine maintenance patches, although its scope awaits later announcements. The official account currently lists Steam, PlayStation, and the Epic Games Store as available platforms; this statement does not announce versions for additional platforms."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-5785501b2e0512564d462069",
+      "source_sha256": "b9e8f1e1ba654a88a309393cc6666d07caf45181be08549a87b2c69ff67ab77e",
+      "paragraphs": [
+        "Serbian National Assembly Speaker Aleksandar Cupic signed a decision on November 26 scheduling the **presidential election for December 27, 2026**. At its November 29 session, the Republic Electoral Commission subsequently established the election's financial plan and adopted financial decisions for its administration. This concerns the presidency and is separate from the October 25 National Assembly election and the subsequent constitution of parliament.",
+        "The election monitoring organization CRTA's public page, checked for this briefing, states that the new parliament's first sitting concluded on November 25. The Student List holds 140 of 250 seats, the speakership, all six deputy speaker positions, and majorities on all 20 parliamentary committees. The 103-seat Aleksandar Vucic - Serbia Wins parliamentary group declined to participate in committee work after receiving no committee chair positions.",
+        "CRTA lists February 15, 2027, as the deadline for electing a new government. The presidential vote has not yet taken place. Winning the parliamentary election, assuming the speakership, and securing approval of a new cabinet are different stages. Having the parliamentary speaker perform presidential duties likewise does not mean a new president has already been elected by voters."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
     {
       "article_id": "article-b0c1bb0f706afd2891426809",
       "source_sha256": "7b2391649b28508a393ab9003e6518978670240990d40e00e6a4844102ee50e6",
@@ -32,6 +231,17 @@
         "Intel CEO Lip-Bu Tan said at the TomorrowX conference on November 19 that **yields for chips made on Intel 18A had reached 70%**. Tom's Hardware reported the statement, and IT Home covered it on November 23. Comparing it with conditions when he became CEO in March 2025, Tan said 18A yields had then been poor. This is progress publicly described by the company's chief executive.",
         "Tan did not specify whether 70% meant functional yield, parametric yield or the proportion of silicon ultimately sellable. Passing functional tests, meeting particular performance and power bins, and being sellable as a specific product are different selection criteria. The figure therefore cannot yet be directly converted into a processor's final cost or the supply share of high-end models.",
         "18A is used for compute tiles in Panther Lake, the Core Ultra 300 series, and in Clearwater Forest Xeon 6+ processors. The latter use multiple chiplets and Foveros Direct 3D stacking, with up to 288 cores. Improvements in process yield still need to be understood alongside die size, packaging and product binning."
+      ],
+      "method": "machine_translation",
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
+    },
+    {
+      "article_id": "article-bd9d8af7d484025c44aa68f6",
+      "source_sha256": "33dc49bf637b096f8953607adb2ff58674be8f2ddebb37a85fdb9ac70467d3a2",
+      "paragraphs": [
+        "Samsung announced the 27-inch Odyssey G6 (G60H) gaming monitor on November 23, featuring **dual modes of up to 1,100Hz at HD and up to 600Hz at QHD**. It uses a Fast IPS panel with a claimed 1ms gray-to-gray response time. The 1,100Hz figure applies to the lower-resolution mode, rather than to 2560 by 1440 resolution.",
+        "The new Odyssey Clear Motion feature is intended to reduce motion blur in fast-moving scenes, and Samsung plans to extend it to more monitors. The G6 also supports HDR10+ GAMING, Black Equalizer, NVIDIA G-SYNC compatibility, and AMD FreeSync Premium. HDR10+ GAMING depends on supported games, graphics hardware, and HDMI connections rather than activating automatically on any console or PC.",
+        "Connections comprise one DisplayPort 2.1 and two HDMI 2.1 ports. The stand supports height, swivel, tilt, and pivot adjustment. Samsung specifies that macOS supports neither Dual Mode nor the native maximum 600Hz refresh rate, and actual refresh rates also depend on source performance and content. Pricing, launch dates, and availability differ by market, and the global announcement gives no uniform mainland China price. Response-time and clarity claims remain manufacturer specifications."
       ],
       "method": "machine_translation",
       "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
@@ -2847,17 +3057,6 @@
       "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
     },
     {
-      "article_id": "article-6756af101ccd97a8ceb7af00",
-      "source_sha256": "af790f58b19b72a880b22e8da160c618a65207696a189c54d2279bdd5e3a0196",
-      "paragraphs": [
-        "After approximately 22.5 hours of flight, the Ship upper stage of SpaceX’s fifteenth Starship test returned to Starbase, Texas, on November 14 local time and was caught by the launch tower’s arms, early on November 15 in Hong Kong/Beijing. **This was the first tower capture of a Starship upper stage after orbital flight.** The BBC’s updated actual liftoff time is 16:47 on November 13 locally, or 06:47 on November 14 in Hong Kong/Beijing, two minutes later than the previously reported planned time.",
-        "Ship deployed 26 Starlink satellites and completed 14 orbits. The Super Heavy booster aborted its intended tower catch minutes after launch, diverted toward the Gulf of Mexico and subsequently exploded. AP’s report carried by NPR Illinois quotes SpaceX as saying its engines stopped early and guidance judged its position unsuitable, triggering the diversion. Engineers are still investigating the cause.",
-        "The two stages had different outcomes. SpaceX previously caught Super Heavy three times; this mission first demonstrated Ship’s post-orbit tower capture but did not recover both stages on one flight. Upper-stage recovery advances full reusability, while repeat-flight reliability, turnaround and economics remain to be demonstrated. One capture does not establish routine reuse of the complete vehicle."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
       "article_id": "article-df3cc718c499a12d46727d93",
       "source_sha256": "58af19160a3adced7c1a15c42bbcd8b942eb5d27880262154428a1b7ee118723",
       "paragraphs": [
@@ -2875,72 +3074,6 @@
         "Netflix released first-look footage for the Magic: The Gathering animated adaptation **PLANESWALKER on November 13, confirming a 2027 debut for Season 1**. The project is a partnership with Hasbro Entertainment and Wizards of the Coast. Only a year has been announced, with no confirmed month, day or episode count and no post-release reception data.",
         "The story centers on conflict among powerful mages known as Planeswalkers, with the pyromancer Chandra at its core. The official synopsis describes her being hunted for her abilities and joining other mages against a war threatening many worlds. The first look shows animated characters, fire magic and battle scenes, offering an initial introduction to the adaptation’s visual direction.",
         "Terry Matalas and Cindy Appel are co-showrunners, Patrick Osborne is supervising director and executive producer, and DIGIC Pictures is the animation studio. Daisy May West produces, and Gabriel Marano is an executive producer. Matalas’s previous projects include Star Trek: Picard, and the official introduction emphasizes building an animated narrative from the card game’s many worlds."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-7deafdaefb224d33bdc914ec",
-      "source_sha256": "597cd27c81db261f2282b506f962a44796b8b1c2f5c2f6bbf8539961757aff2b",
-      "paragraphs": [
-        "Google announced on November 13 that Google Wallet connections were rolling out to Gemini app users in the United States, on the web and on Android and iOS. Users can opt to connect Wallet through Personal Intelligence and link financial accounts through Plaid, allowing Gemini to explain everyday spending, cash flow and budgets using account information. The connection is optional, and the announcement does not limit it to a particular paid plan.",
-        "Official examples include cash-flow charts, recurring-charge detection, noticing subscription price increases and organizing a holiday budget using other information the user has connected. The Wallet integration is for understanding financial information. **Access is read-only: Gemini cannot use it to transfer, manage or invest money.** Users can turn the connection off at any time.",
-        "Google also added Memory Summary, a view in which users can inspect and edit the personal information retained by Personal Intelligence. The summary is available wherever Personal Intelligence is offered, a different geographic scope from the U.S. Wallet rollout. Payment availability, account-data access and autonomous payment authority are separate capabilities; this announcement does not combine them into a single authorization."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-9ca03827ccc9ae04d804c5e9",
-      "source_sha256": "07612d9ddc8f56c559553006554a1d58d7443baa36f289e39ff47528ef12b1e9",
-      "paragraphs": [
-        "In its public report summary published on November 13, Jon Peddie Research says **worldwide PC client CPU shipments totaled 60.8 million in Q3 2026, down 3.4% sequentially and 6.5% year over year**. Desktop CPU shipments fell 13% year over year and notebook CPU shipments 4%. These are processor shipments, not final PC retail sales or a decline in processor performance.",
-        "Server CPU shipments reached 8.13 million, up from 7.83 million in Q2 and 6.59 million a year earlier, moving in the opposite direction from clients. JPR gives AMD 34.1% and Intel 65.9% of server CPU units, not revenue. Integrated GPU shipments totaled 54.9 million, down 3% sequentially and 3.8% year over year; AMD held 23% and Intel 77%. These iGPU shares do not represent the entire discrete GPU market.",
-        "JPR attributes the weak client market to lean OEM inventories after Q2 restocking and soft DIY demand, with expectations for memory and other component prices affecting purchase timing. It expects difficult PC conditions through the first half of 2027; that is a forecast, not an observed full-year outcome. The public page provides the quarterly figures and charts; additional analysis and workbooks in the paid report have not been treated as material read."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-b5c8544fafe2cba7f202e7a4",
-      "source_sha256": "e9bc759d3b74a5ea7d0dd996430bf797af05f03e2923cc4bc4caef08cd2711c6",
-      "paragraphs": [
-        "GlobalFoundries held a groundbreaking on November 13 for a new 300mm semiconductor fab at its Malta, New York site. It is the first of two factories previously announced under a U.S.–Japan initiative and is **expected to begin operations in 2029**, serving foundational semiconductor demand in automotive, industrial and connected infrastructure markets. Groundbreaking is a construction milestone, not operating manufacturing capacity.",
-        "The two-fab framework provides up to US$21 billion in funding, with Japanese investment and GF’s technology, manufacturing expertise and operations. The first fab has an initial investment of about US$10 billion and US$570 million in New York incentives; roughly another US$10 billion is planned for the second. At full operation, the first is expected to add about 900,000 300mm wafers of annual capacity, with approximately the same from the second. These are future capacity plans.",
-        "GF expects the two-fab initiative to create about 27,000 construction and ecosystem jobs and more than 1,000 high-skilled manufacturing jobs. Those projections are not all current permanent fab hires. The groundbreaking follows the October 14 announcement of GF’s technology-provider and operator role. Construction progress, funding implementation and the 2029 operating target remain subject to actual project delivery."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-f4aab3e216f34e9232e6049f",
-      "source_sha256": "dd6dbb2be3c3f6914a2be88c7ab6ddabf21cc69e74ea767fb59b919778be5586",
-      "paragraphs": [
-        "Germany’s Bundestag approved an intelligence reform on November 13, expanding the powers of the foreign intelligence service BND and domestic agency BfV against espionage, terrorism and sabotage. The changes extend beyond information gathering to **active intervention under specified conditions**, including cyber measures, encrypted-communications surveillance and biometric-data comparisons. Available reports confirm parliamentary approval but do not establish when every provision enters into force.",
-        "The reform allows the BND to act against hostile infrastructure abroad, for example by disabling servers used by foreign hacking groups. Under statutory conditions, the BfV may covertly enter premises to address weapons or explosives risks and interfere with attack infrastructure, redirect traffic or delete material used for attacks. Arrests and overt searches remain police functions. Some measures require advance legality review by an oversight body with members from judicial backgrounds.",
-        "Interior Minister Alexander Dobrindt said the expanded powers were needed to respond to threats from abroad and at home and reduce reliance on allied intelligence. Supporters emphasized democratic resilience and oversight, while opponents warned that domestic intelligence was moving closer to policing and weakening the institutional separation between them. The dispute concerns the scope, authorization thresholds and adequacy of oversight, rather than the removal of all constraints on German intelligence activity."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-860bd9a10a50ccf66c83e858",
-      "source_sha256": "1c30e7e55112b51e861cb797bebb958a243310e1b978e02ad153dabaf2399f74",
-      "paragraphs": [
-        "In an AFP interview during the UN climate conference on November 13, UN Development Programme Administrator Alexander De Croo urged national delegations and institutions including the IMF to increase funding for developing countries vulnerable to El Niño. The policy brief he cited, The Cost of Waiting in a Warmer World, was actually published on **November 10**. It compares anticipatory action with post-disaster assistance, rather than adding a new measure of realized losses on November 13.",
-        "For scenarios protecting vulnerable households in developing countries, the brief estimates that pre-arranged support could require up to about **US$36 billion**, compared with roughly **US$73 billion** if assistance waits until after the shock. These are modeled household-protection costs dependent on assumptions about impacts and policy responses. They are neither total economic damage from El Niño nor an already allocated UN aid budget.",
-        "The policy proposals include preparing social protection, arranging finance in advance and reducing disaster risks to ease household burdens from interacting food-price, income and climate shocks. The report examines how response timing changes assistance needs; it does not establish a particular location’s disaster date, eventual intensity or casualties. Climate-risk assessments and actual national funding availability remain separate matters."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-90a5432ca3c3d97ab18d2168",
-      "source_sha256": "c8cc58c59f893f2e9001d8eeb948c08b1b90dff95f9f65ba8864fdb07c167eb3",
-      "paragraphs": [
-        "OpenAI introduced ChatGPT Wallet on November 13, initially for **ChatGPT Pro users in the United States aged 18 or over**, with eligible U.S.-issued cards and integration with its shopping agent. Payment-network partners include American Express, Mastercard and Visa. The initial rollout does not cover every region, every ChatGPT plan or a generally available developer payments API.",
-        "After a user adds a card, the agent can help find products and prepare a transaction. Before payment, the user still reviews the items, total and selected card, then approves through a security check such as facial or fingerprint authentication. Payment networks use tokens instead of actual card details, so the agent and merchant do not receive the real card number. Eligible existing card rewards and dispute protections continue to apply.",
-        "OpenAI also described a future direction involving advance authorization within spending, category or time limits. That remains prospective. The present release centers on **review and approval for each purchase**, rather than unrestricted autonomous spending. Merchant tools and guidance accompany the launch, with the initial focus on connecting product discovery, checkout preparation and cardholder confirmation."
       ],
       "method": "machine_translation",
       "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
@@ -2968,28 +3101,6 @@
       "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
     },
     {
-      "article_id": "article-68e7ef59b8e07c93d2932916",
-      "source_sha256": "d47b33ca56495acd693fdd68d5e04bdc0bf0d6fa3a2d1cdb4e842865e4bb0ab4",
-      "paragraphs": [
-        "Sony outlined progress on QSSR for the standard PS5 on November 13. **The update for Marvel’s Spider-Man 2 is already live**, covering both Fidelity and Performance modes. The 2023 game thereby adds AI-guided image reconstruction. Its developer reports improved detail clarity and image stability in motion; the announcement does not provide a uniform frame-rate gain that can be treated as an independent benchmark.",
-        "QSSR stands for Quick Spectral Super Resolution. It shares technical foundations and interface concepts with PSSR on PS5 Pro and forms part of Sony and AMD’s Project Amethyst collaboration. Its availability on the standard PS5 does not give that console the Pro’s hardware performance. Developers must integrate support game by game; a support list does not mean every existing PS5 title automatically uses it.",
-        "The remaining schedules differ. Control Resonant plans a December update; ARC Raiders and The Finals describe support as coming soon; No Man’s Sky specifies the next few weeks; and Hell Let Loose: Vietnam points to a future update. **Live support and planned updates are separate states.** The announcements establish the technology’s expanding reach, but do not show identical image-quality or performance benefits across every game and mode."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-4299a3ba81334a440e04b32d",
-      "source_sha256": "7658458013d04e8d6857190ed96a230c6b4785eb4ac5b21dd0f48a6cde04f079",
-      "paragraphs": [
-        "Nextcloud announced on November 13 that a **ready-to-use download of Nextcloud Office Desktop, powered by Euro-Office, is now available**. It includes document, spreadsheet, presentation and PDF editors, supports offline local work and can connect to Nextcloud Hub for collaboration. Euro-Office’s first production-ready release was on June 9, and the desktop app had already been announced with Hub 26 Summer. The new development is the downloadable ready-to-use version.",
-        "Supported platforms are Windows x64 and ARM64, Linux .deb and .rpm packages, and Apple Silicon Macs. The developer claims high compatibility with DOCX, XLSX, PPTX and open formats including ODT, ODS and ODP. That is a vendor compatibility claim, not an independent test of every complex layout, formula or macro. The macOS list does not also confirm an Intel Mac version.",
-        "The desktop app can use locally installed fonts, set file passwords or editing restrictions, and sign documents using digital certificates. Real-time co-editing requires a connection to Nextcloud; offline local editing does not imply offline multi-party synchronization. Collaborators without the same fonts may see substitutions. The project accepts development contributions under AGPL v3."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
       "article_id": "article-aca4f7069258250bf4ba748a",
       "source_sha256": "2fcede7e653bc750393cf35671efa2e2453a9cc8506b13dcb4158e3ba8c36e70",
       "paragraphs": [
@@ -3001,81 +3112,12 @@
       "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
     },
     {
-      "article_id": "article-d0f9bf46fa9dba7cc8efaedf",
-      "source_sha256": "542852ce8ec9486a9627b4359037199db17075f26f3b5283582ea40649d7793d",
-      "paragraphs": [
-        "Google DeepMind opened the SatWeave and PARDIG datasets behind WeatherNext 3 on November 13, providing historical archives and live feeds for weather, hydrology and climate applications. SatWeave unifies observations from different geostationary weather satellites into an hourly global mosaic, with an archive spanning more than a decade. It lets the model observe developing clouds and storms at shorter initialization intervals.",
-        "PARDIG is trained on sparse spaceborne radar observations from NASA’s Global Precipitation Measurement Core Observatory, using SatWeave imagery and atmospheric fields from ECMWF as inputs. Its global precipitation maps have **15-minute temporal resolution and roughly 10-kilometer spatial resolution**, with an average latency of about five hours. Fifteen minutes describes the data time grid, not a guarantee that all results are available within 15 minutes of observation.",
-        "The developers evaluated the data against radar networks in the United States, Europe and Japan and more than 36,000 weather stations worldwide. They report over 30% better hourly detection skill for light-to-moderate precipitation than NASA’s IMERG-Final. The article’s CSI curves use 2016–2023 radar data and different precipitation thresholds. This is a developer comparison on specified metrics, not a 30% reduction in every location’s precipitation error or an independent measure of flood-forecast accuracy.",
-        "PARDIG’s historical archive covers 1999–2026. Both datasets are openly available through Google Cloud Storage, while PARDIG historical catalogs are also in Google Earth Engine. The team hopes to support improved flood, landslide and drought models. Those downstream applications still require validation for particular regions, terrain and events; precipitation reanalysis data alone do not constitute a completed disaster-warning system."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
       "article_id": "article-46c0bed69a65a7f1fddbaf25",
       "source_sha256": "8dbba3d1014e3fef73a78be250ee31c547f50d91e589f03ecc0216caa90cf2d3",
       "paragraphs": [
         "Netflix released the trailer for the Indian comedy Dhindora Season 2 on November 13, confirming a **November 20, 2026 premiere on Netflix**. This is a trailer and scheduling announcement ahead of release. It does not specify an episode count, episode-by-episode schedule or exact release time, nor does it establish equivalent platform service or distribution arrangements in mainland China.",
         "Bhuvan Bam again plays multiple family and friendship-circle characters, including Titu Mama, Babloo, Janki, Sameer and Bancho. New cast member Sanjeeda Sheikh plays Kavita Mami, Titu Mama’s wife. The season centers on Titu Mama’s financial troubles and attempts to repair relations with his in-laws. The trailer continues the exaggerated characters and family-conflict comedy.",
         "Season 2 is directed by Sneha Shetty Kohli and written by Bhuvan Bam, Abbas Dalal, Hussain Dalal and Chetan Dange, with Rohit Raj and Bhuvan Bam producing. The show extends the BB Ki Vines digital character world onto Netflix, with the platform’s larger scale and familiar characters central to its promotion. These are pre-release production and distribution details; reliable post-release audience samples or reception findings for this season are not yet available."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-3ac3ef4a58bf62318e58a498",
-      "source_sha256": "0b35c66ff16b4f4ef1600276644dd4251c5cbdce2696de753cffc7cae34c7935",
-      "paragraphs": [
-        "The People’s Bank of China released preliminary October financial statistics on November 13. **Aggregate financing to the real economy stood at RMB469.16 trillion at the end of October, up 7.2% year on year.** Broad money, M2, totaled RMB359.06 trillion, up 7.1%. The former is the outstanding financing balance obtained by the real economy from the financial system, while the latter is a money-supply measure. They cannot be added together as new financing for the month.",
-        "Aggregate financing flows totaled RMB28.61 trillion in January–October 2026, RMB2.29 trillion less than a year earlier. Within that measure, renminbi loans to the real economy increased RMB10.91 trillion, RMB3.61 trillion less year on year. Net corporate-bond financing was RMB3.10 trillion, up RMB1.27 trillion, while net government-bond financing was RMB11.49 trillion, down RMB459.2 billion. These are cumulative January–October flows describing financing composition, not October-only amounts.",
-        "Under the financial-statistics measure, renminbi loans increased **RMB11.42 trillion** in the first ten months. Their end-October balance was RMB283.33 trillion, up 4.7% year on year. Household loans fell RMB1.46 trillion over the period, while loans to enterprises and public institutions rose RMB12.39 trillion. Total renminbi loans have a different scope from renminbi loans to the real economy within aggregate financing; RMB11.42 trillion and RMB10.91 trillion are therefore not contradictory readings of the same indicator.",
-        "The monthly weighted-average interbank lending rate was 1.30% in October, down 0.10 percentage points from September. The pledged bond-repurchase rate was 1.33%, down 0.07 percentage points. These are monthly averages from market transactions, not an announcement of an equivalent same-day central-bank policy-rate cut. The figures remain preliminary and may subsequently be revised."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-ee2ade2bed289b38d5f3280a",
-      "source_sha256": "665f4f671b479cc0def67ee5eff126f6facb3d0924c74f7154395d4503ec868d",
-      "paragraphs": [
-        "Citing Reuters on November 13, Lianhe Zaobao reported that former minister Alan Milburn, who is reviewing youth employment in Britain, is expected to submit a report next week recommending tighter access to some illness- and disability-related benefits for people under 25 and more resources for employment support. These are proposed reforms, not rules already in force, and no final legislative text is supplied.",
-        "Estimates released by the Office for National Statistics on August 27 put **981,000 people aged 16–24 in the UK outside employment, education or training in April–June 2026, or 13.0% of that age group**. The number rose by 30,000 year over year but fell by 30,000 from the first quarter. The share increased 0.2 percentage points annually and fell 0.5 points quarterly. These figures describe the second quarter, not newly unemployed people in November.",
-        "NEET includes both unemployed and economically inactive young people, with the relevant age-group population as its denominator, unlike the unemployment rate’s labor-force denominator. Milburn argues that spending is tilted toward benefits rather than employment assistance and wants more help for young people returning to work; the report also notes possible opposition from Labour MPs to benefit cuts. ONS cautions that estimates for such small subgroups are subject to sampling variability. Its next NEET release is scheduled for November 26."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-a8370c3e10fe20b0058731ec",
-      "source_sha256": "facfead4351ca1071ebc449aefb3a3fe04b856f5529a2d690ea897bb98a6e55d",
-      "paragraphs": [
-        "A Shanghai investigation group published findings on November 13 concerning a child’s death during gene-editing research associated with Shanghai Jiao Tong University School of Medicine. It identified violations in preclinical research, ethics review, informed consent and disclosure. **Two individuals, identified in the notice by the surnames Qiu and Yang, were dismissed and barred for five years from undertaking or participating in science programs and awards**, with entries in the database of serious research-integrity breaches. Other responsible personnel received removal, demotion or disciplinary sanctions.",
-        "The child had Snijders Blok-Campeau syndrome. The family contacted researchers in 2023 seeking a customized gene-editing treatment. A hospital ethics committee approved the clinical research in January 2025; the child received an injection that March and died on March 31 despite resuscitation. The notice says the hospital attributed the death to thrombotic microangiopathy as a gene-therapy complication. The related Nature paper appeared only in February 2026. The death, publication and investigation findings thus belong to different periods.",
-        "Investigators found delayed communication of safety-report results, omission of negative research findings from the paper and undisclosed conflicts of interest. **They found no fabrication of the paper’s data, but did identify breaches of academic standards.** Scientific and ethical reviews were inadequate and informed consent defective. Some personnel also received about RMB1.06 million from the family; the funds were returned or surrendered. Institutions were ordered to rectify problems, medical facilities received administrative penalties, and Shanghai’s health commission is conducting special inspections of clinical research involving new biomedical technologies."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-d91c8d76cb1d90dbb0755c85",
-      "source_sha256": "40288dd648436a58f1ac1340281469545a6f6e8f651d7ea9cc907b0aee39868b",
-      "paragraphs": [
-        "Tencent Hunyuan released the real-time voice model **Hy Realtime** on November 13. It is already used in Yuanbao voice calls, Tencent customer service and other products. The current entry point is voice calling in the latest Yuanbao app with the “Chuyu” voice; a web demo presents some capabilities. A Tencent Cloud API is still planned for the near future, with no announced general-availability date or pricing.",
-        "The update combines basic voice conversation with tool use. The team says the model can decide from context and user intent whether to search online, connecting search decisions, tool calls and answer generation. It also strengthens intent recovery for unclear, incomplete or self-corrected speech, multi-turn instruction following and context management.",
-        "Singing was co-designed by Hunyuan and Tencent Music Entertainment’s Lingyin AI team. Users can request music by artist, album, style, language or release year and continue selecting songs using the earlier conversation. The team also reports improvements to audio quality, pronunciation, prosody and emotional progression, with internal expert A/B testing of singing performance.",
-        "The reported experience advantages and test conclusions come from Tencent’s team; a complete independently reproducible test set was not provided. Future priorities include full-duplex interaction, long-term personalized memory and interaction between foreground and background agents. These are development directions, separate from currently available features. The release does not announce model weights or an open license."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-e1e193c35c8c2bfca93ae383",
-      "source_sha256": "4066eea282baaaac1a55b4c1f8afe983c7584b6047d7fe877f2b25f0a33c5b9d",
-      "paragraphs": [
-        "China Railway’s Kunming division said **Pier No. 9 of the Nanxi River Grand Bridge on the Wenshan–Mengzi railway was completed on the morning of November 12**, when the final concrete-filled steel-tube section was pumped into place. Railway authorities describe this as the first use of a lattice-pier structure in a domestic railway project. This milestone concerns a pier, rather than completion or opening of the entire bridge or railway.",
-        "Located in Zhicun, Mengzi, Yunnan, the bridge is 789.71 meters long, with a maximum deck-to-ground height of 118 meters. It has three lattice piers. Pier No. 9 is 105 meters tall, the railway’s highest, and its lattice portion comprises seven segments assembled from 176 components, the heaviest weighing 24 tonnes. The site crosses a deeply incised valley with rockfall hazards and karst conditions.",
-        "Steel tubes and I-beams form a tapered pier, wider at the bottom, filled with high-strength concrete. Railway authorities say the design can save 30%–50% of concrete and steel and reduce site pollution and construction risks through prefabricated assembly, but the notice supplies no uniform material-comparison baseline. The approximately 116-kilometer, electrified double-track passenger-and-freight line is designed for 160 km/h. About 63% of pre-track civil works is complete, with bridges, tunnels and stations still under construction."
       ],
       "method": "machine_translation",
       "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
@@ -3408,17 +3450,6 @@
       "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
     },
     {
-      "article_id": "article-cb7d3720ede0b59ec95d88ce",
-      "source_sha256": "ba94c3407d6c34c2d459d4ee36e75234afda5f181fb42377b693aac65e9fe532",
-      "paragraphs": [
-        "On November 10, Obsidian announced Side Effects Guaranteed, the first story DLC for The Outer Worlds 2, scheduled for **December 2**. Part two of the expansion is planned for spring 2027. A distress signal from a derelict ship leads into an abandoned settlement and a power struggle within Sub Rosa. This is an announcement of content and timing, not a release that has already happened.",
-        "The DLC adds Elysium Valley, quests, five weapons, perks and flaws, raises the level cap to 36 and introduces a radio station with 20 songs. Revealed weapons include the Immobilizer, which suspends targets, and the 1/6 Resolver, whose sixth shot has special impact. These are substantial combat and story additions rather than routine bug fixes.",
-        "The expansion triggers before the main story’s point of no return, with a main-menu shortcut using a level-27 preset character whose skills and perks can be assigned. A simultaneous update for base-game players adds respec options and customization of skill points per level. The story DLC is included in the Premium Edition and corresponding upgrade. Base-game changes and paid-expansion entitlements are separate."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
       "article_id": "article-76a2354e4cd9be5c03e2216e",
       "source_sha256": "66fea5fcdbdcb356f6cc3e57c030e73c7b3e8c8da675a7defd38b1307b656f29",
       "paragraphs": [
@@ -3436,29 +3467,6 @@
         "Netflix has released a trailer and distribution plans for Danny Boyle’s **Ink**. The film is scheduled for **select cinemas on December 11, 2026**, followed by **Netflix in the United States and Latin America on January 8, 2027**. That streaming territory is not worldwide, so the date cannot be applied automatically to Hong Kong or other regions.",
         "Adapted from James Graham’s play of the same name, the film is set in London in 1969 and follows newspaper competition and the transformation of The Sun. Jack O’Connell plays Larry Lamb, Guy Pearce plays Rupert Murdoch and Claire Foy plays Jules Davies, with the premise centered on the characters and the business environment of journalism.",
         "The released material consists of a trailer, cast details and a cinema/streaming timetable. The theatrical and Netflix releases are separate windows spanning 2026 and 2027. The official announcement provides no sample of critics’ scores or overall audience assessment; what is confirmed is the distribution plan for an upcoming film."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-834e77898424289a18922840",
-      "source_sha256": "a679cc67a759394db6f0f980a1a84207ab7d75f4ccd6d648ff27e17c8bb41e7f",
-      "paragraphs": [
-        "On November 10, PlayStation.Blog detailed **Marathon’s substantial Symbiosis update, due December 8**. Fungal growth and alien life transform Perimeter, adding playable spaces such as the underground Burrows and submerged Reservoir, with the Tick Queen beneath the surface.",
-        "Phase one of Expedition is PvE-only, structured around three successive runs. Players can go alone or with a crew through combat and environmental challenges without PvP threats, using Flash Boosts to shape a run’s build. Deathmatch is an experimental beta with short 3v3 point-scoring matches without risking permanent loadouts. Other additions include the Limbo social space, firing ranges, a dueling pit, the Bishop shell, a flamethrower and a new revolver.",
-        "An **Open Play Week is scheduled for December 8–15**, alongside the update, and has not begun. The announcement confirms cross-play and cross-save for the existing PS5 version, but cross-save requires the appropriate game on each platform, network accounts and a linked Bungie account. Console online play also has paid-subscription requirements. The activity week does not imply permanent free ownership."
-      ],
-      "method": "machine_translation",
-      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
-    },
-    {
-      "article_id": "article-15109e30788e1a1bf930bf31",
-      "source_sha256": "69314634e7ab00eefd66802ec5bf533bbb233fc5d23fa4a4372170c4b374b800",
-      "paragraphs": [
-        "Bandai Namco Holdings announced on November 10 that its board had resolved that day to **discontinue Canadian developer Reflector Entertainment’s business and proceed with dissolution and liquidation**. It said it had considered future business plans, additional investment needs, profitability prospects and business continuity. The board decision has been made, but liquidation procedures are not complete.",
-        "Founded in 2015, Reflector is wholly owned by Bandai Namco Entertainment Europe and plans and develops entertainment content including console games. It developed Unknown 9: Awakening, released in 2024. The formal notice places the decision within an ongoing review of the group’s business portfolio and internal development structure. It does not identify a particular controversy or review score as the cause of liquidation.",
-        "The company expects to record an **extraordinary loss of approximately €21 million, or about ¥3.5 billion**, in its consolidated statements for the third quarter, covering nine months, of the fiscal year ending March 31, 2027 and thereafter. This remains an estimate based on current information. The actual amount and recognition timing are under review and may change with tax, accounting and liquidation procedures.",
-        "Necessary procedures will follow local law, and **no definite completion date has been set**. The notice’s figures for the year ended March 2026 still show an operating profit but a loss attributable to owners of approximately C$1.983 million. Operating profit, net loss and future liquidation charges are distinct measures and must not be combined as one type of loss."
       ],
       "method": "machine_translation",
       "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
@@ -3663,14 +3671,14 @@
     },
     {
       "article_id": "article-d8a6692f1a48616fc91f269b",
-      "source_sha256": "a63eed92626c07cc964cce15ba6938506296e712ddb777ff2be76b31f923701b",
+      "source_sha256": "4303b21cc0e303e443b519ca00ea4a132ba720b5ffe3aa10ec36994c46300188",
       "paragraphs": [
-        "Netflix updated production news for heist thriller The Take on November 3, confirming that Danai Gurira had joined the cast. **The film is shooting in New Jersey, with no streaming release date announced**. Denzel Washington, Robert Pattinson and Daisy Edgar-Jones lead the cast. It remains an upcoming project in production, rather than a newly released film.",
-        "Fernando Meirelles directs from a screenplay by Simon Kinberg. Both also produce alongside Audrey Chon, with Samson Mucke as executive producer. Other announced cast members include Sean Harris, Moisés Arias and Justin Kirk.",
-        "The announced premise centers on a bank guard, a teller and a master thief caught in a dangerous contest driven by cons and betrayals. Netflix describes it as an unconventional heist movie."
+        "Netflix released an initial trailer and production information for The Take on December 1, confirming **a January 15, 2027 release in select theaters and on Netflix**. Denzel Washington, Robert Pattinson, and Daisy Edgar-Jones star. Fernando Meirelles, director of The Two Popes, directs a script by Simon Kinberg. This concerns an upcoming film and provides no theatrical release date for mainland China.",
+        "The story follows Noah, a former Army captain adjusting to civilian life. Washington's experienced thief Christian Carter recruits him to rob a wealthy Manhattan bank, but Noah's girlfriend Rose works there as a teller, entangling the heist with his intimate relationship. These are the publicly announced starting circumstances.",
+        "In an interview, Meirelles explains that the script has a nonlinear, puzzlelike structure and that the film follows Noah's perspective almost throughout, limiting the audience's knowledge to what he knows. Danai Gurira, Sean Harris, and others also appear, with Meirelles, Kinberg, and Audrey Chon producing. The creative team and narrative setup provide reasons to follow the project; promotional descriptions in the studio's trailer are not independent critical reception."
       ],
       "method": "machine_translation",
-      "engine": "OpenAI conversation model; model-reviewed for paragraph alignment, names and numeric consistency; not human-certified."
+      "engine": "ChatGPT中文详报逐段英译；核对事实归属、否定、预测、段落、日期、数值及单位，未标为人工翻译"
     },
     {
       "article_id": "article-ebdc2a67c4e68e90f3e20b66",
@@ -3824,17 +3832,6 @@
         "[2026 New Season Review] The third season of \"Dark Night Agent\" was released on February 19, 2026. Gabrielle Bass continues to play Peter Sutherland, with a new storyline involving Istanbul, Mexico City, Washington, New York, and the Dominican Republic. Journalists, new partners, and White House insiders enter a larger conspiracy network.",
         "The main genres of this series promise to focus on tracking, betrayal, and action pressure, rather than a slow-paced documentary on real political issues. The increased number of cross-border locations provides greater room for action, and also requires that the motivations of the characters and the evidence chain remain consistent. The expansion of official propaganda should be judged separately from the specific narrative quality. Currently, the reviews from critics and viewers of the third season both reach the screening criteria of this column, making it suitable for those who already enjoy the genre style of the first two seasons to continue their exploration. This article is only based on the information already publicly introduced, and does not prematurely reveal who the insider is, nor does it leave the \"next year February\" from the previous trailer unchanged as future news.",
         "[Reputation Section | 2026-11-02] This season: Rotten Tomatoes critic positive percentage is 86% (14 reviews), and the audience positive percentage is 82% (the page shows 250+ reviews). This is the percentage of positive reviews, not the average score; the sample and percentage may vary."
-      ],
-      "method": "machine_translation",
-      "engine": "Qwen3-4B Q4_K_M / llama.cpp b12063; paragraph translation with sampled corrections"
-    },
-    {
-      "article_id": "article-bc5fa988f2731ae934cf839e",
-      "source_sha256": "b6d31c717c11c7b2ec062d38f5b299c982393435d4d5497ebb3a972188fcf4b6",
-      "paragraphs": [
-        "[New Season Reputation] \"Running Point\" places sports themes within the power dynamics of family businesses. After Isla Gordon took over the Los Angeles Waves basketball team, she had to deal with the pressure of professional sports performance, the expectations of her family members, and whether she was capable of handling the management position. The second season continues along this character foundation, and the official main storyline is not a technical review of a particular game.",
-        "The appeal of this type of series lies in the tension between office comedy, family dynamics, and professional competition: a management decision may affect the locker room or alter the status between family members. For those who want light comedy but also want clear career goals for the characters, it offers an additional layer of organizational pressure compared to a purely elite romance-themed plot. The following section uses the second season's independent audience page to avoid treating the first season's reviews as proof of the new season's quality; this introduction does not conflate the fictional team with the real NBA teams, nor does it claim that the show's operational methods are equivalent to the actual management standards of professional teams.",
-        "[Reputation Section | 2026-11-02] This season: Rotten Tomatoes critic approval rating is 85% (13 reviews), and the audience approval rating is 79% (the page shows over 100 reviews). This is the percentage of positive reviews, not the average score; the sample and percentage may vary."
       ],
       "method": "machine_translation",
       "engine": "Qwen3-4B Q4_K_M / llama.cpp b12063; paragraph translation with sampled corrections"
